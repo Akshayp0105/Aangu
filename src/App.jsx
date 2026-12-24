@@ -33,6 +33,11 @@ const MESSAGE_SEGMENTS = [
     className: "card-message__verse-quote",
     text: "“Where you go, I will go.”",
   },
+  {
+    key: "signature",
+    className: "card-message__signature",
+    text: "by Akshay",
+  },
 ];
 
 const CHAR_DELAY_MS = 28;
@@ -144,6 +149,7 @@ function TypedCardMessage({ onComplete }) {
         {renderSegment(MESSAGE_SEGMENTS[4], 4)}
         {renderSegment(MESSAGE_SEGMENTS[5], 5)}
       </div>
+      {renderSegment(MESSAGE_SEGMENTS[6], 6)}
     </div>
   );
 }

@@ -342,6 +342,20 @@
   opacity: 0.92;
 }
 
+.card-message__signature {
+  position: absolute;
+  bottom: 4cqw;
+  right: 5cqw;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 3.3cqw;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #FF599B;
+  text-align: right;
+  opacity: 0.92;
+}
+
 /* Soft floating shadow placed out of flex flow so the card stays dead-center */
 .card-shadow {
   position: absolute;
